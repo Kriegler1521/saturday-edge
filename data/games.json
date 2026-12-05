@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:50:24.145006+00:00",
+  "updated_at": "2026-12-05T18:01:45.239172+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
@@ -124,17 +124,17 @@
         "name": "Miami Hurricanes",
         "abbreviation": "MIA",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "score": 0
+        "score": 7
       },
       "away": {
         "id": "154",
         "name": "Wake Forest Demon Deacons",
         "abbreviation": "WAKE",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-        "score": 0
+        "score": 10
       },
       "kickoff": "2026-12-05T17:00Z",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral": true,
       "prediction": {
@@ -161,10 +161,10 @@
         "name": "Toledo Rockets",
         "abbreviation": "TOL",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
-        "score": 0
+        "score": 7
       },
       "kickoff": "2026-12-05T17:00Z",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral": true,
       "prediction": {
