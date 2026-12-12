@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T05:53:54.650358+00:00",
+  "updated_at": "2026-12-12T22:14:28.219627+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
-  "training_games": 891,
+  "training_games": 901,
   "training_cutoff": "Before current week",
-  "active_week": 14,
+  "active_week": 15,
   "games": [
     {
       "id": "401862844",
@@ -14,26 +14,26 @@
         "name": "Army Black Knights",
         "abbreviation": "ARMY",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-        "score": 0
+        "score": 17
       },
       "away": {
         "id": "2426",
         "name": "Navy Midshipmen",
         "abbreviation": "NAVY",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
-        "score": 0
+        "score": 24
       },
       "kickoff": "2026-12-12T20:00Z",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral": true,
       "prediction": {
-        "home_margin": 2.8,
-        "home_spread": -2.8,
+        "home_margin": 2.7,
+        "home_spread": -2.7,
         "model": "Experimental opponent-adjusted ridge ratings",
         "games_home": 11,
         "games_away": 11,
-        "trained_through_week": 13,
+        "trained_through_week": 14,
         "calibrated": false
       }
     }
