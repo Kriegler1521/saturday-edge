@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:14:28.219627+00:00",
+  "updated_at": "2026-12-13T13:29:59.570604+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
@@ -14,7 +14,7 @@
         "name": "Army Black Knights",
         "abbreviation": "ARMY",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-        "score": 17
+        "score": 27
       },
       "away": {
         "id": "2426",
@@ -24,15 +24,607 @@
         "score": 24
       },
       "kickoff": "2026-12-12T20:00Z",
-      "status": "In Progress",
+      "status": "Final",
+      "completed": true,
+      "neutral": true,
+      "prediction": null
+    },
+    {
+      "id": "401874403",
+      "home": {
+        "id": "202",
+        "name": "Tulsa Golden Hurricane",
+        "abbreviation": "TLSA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+        "score": 0
+      },
+      "away": {
+        "id": "338",
+        "name": "Kennesaw State Owls",
+        "abbreviation": "KENN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-15T22:30Z",
+      "status": "Scheduled",
       "completed": false,
       "neutral": true,
       "prediction": {
-        "home_margin": 2.7,
-        "home_spread": -2.7,
+        "home_margin": 6.5,
+        "home_spread": -6.5,
         "model": "Experimental opponent-adjusted ridge ratings",
-        "games_home": 11,
-        "games_away": 11,
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874404",
+      "home": {
+        "id": "249",
+        "name": "North Texas Mean Green",
+        "abbreviation": "UNT",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2084",
+        "name": "Buffalo Bulls",
+        "abbreviation": "BUFF",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-16T02:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 5.2,
+        "home_spread": -5.2,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 13,
+        "games_away": 13,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401932016",
+      "home": {
+        "id": "278",
+        "name": "Fresno State Bulldogs",
+        "abbreviation": "FRES",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+        "score": 0
+      },
+      "away": {
+        "id": "6",
+        "name": "South Alabama Jaguars",
+        "abbreviation": "USA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-17T00:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 2.0,
+        "home_spread": -2.0,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874405",
+      "home": {
+        "id": "2226",
+        "name": "Florida Atlantic Owls",
+        "abbreviation": "FAU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+        "score": 0
+      },
+      "away": {
+        "id": "41",
+        "name": "UConn Huskies",
+        "abbreviation": "CONN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-18T16:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": false,
+      "prediction": {
+        "home_margin": 2.1,
+        "home_spread": -2.1,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874406",
+      "home": {
+        "id": "333",
+        "name": "Alabama Crimson Tide",
+        "abbreviation": "ALA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2132",
+        "name": "Cincinnati Bearcats",
+        "abbreviation": "CIN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-18T19:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 15.1,
+        "home_spread": -15.1,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874295",
+      "home": {
+        "id": "252",
+        "name": "BYU Cougars",
+        "abbreviation": "BYU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+        "score": 0
+      },
+      "away": {
+        "id": "84",
+        "name": "Indiana Hoosiers",
+        "abbreviation": "IU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-19T01:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": false,
+      "prediction": {
+        "home_margin": 0.5,
+        "home_spread": -0.5,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 13,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874296",
+      "home": {
+        "id": "2633",
+        "name": "Tennessee Volunteers",
+        "abbreviation": "TENN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2294",
+        "name": "Iowa Hawkeyes",
+        "abbreviation": "IOWA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-19T17:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": false,
+      "prediction": {
+        "home_margin": 4.2,
+        "home_spread": -4.2,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874297",
+      "home": {
+        "id": "251",
+        "name": "Texas Longhorns",
+        "abbreviation": "TEX",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "score": 0
+      },
+      "away": {
+        "id": "68",
+        "name": "Boise State Broncos",
+        "abbreviation": "BOIS",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-19T20:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": false,
+      "prediction": {
+        "home_margin": 6.4,
+        "home_spread": -6.4,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 13,
+        "games_away": 13,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874298",
+      "home": {
+        "id": "2390",
+        "name": "Miami Hurricanes",
+        "abbreviation": "MIA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2641",
+        "name": "Texas Tech Red Raiders",
+        "abbreviation": "TTU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-20T00:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": false,
+      "prediction": {
+        "home_margin": 6.1,
+        "home_spread": -6.1,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 13,
+        "games_away": 13,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874407",
+      "home": {
+        "id": "2393",
+        "name": "Middle Tennessee Blue Raiders",
+        "abbreviation": "MTSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2026",
+        "name": "App State Mountaineers",
+        "abbreviation": "APP",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-21T16:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 0.3,
+        "home_spread": -0.3,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874408",
+      "home": {
+        "id": "326",
+        "name": "Texas State Bobcats",
+        "abbreviation": "TXST",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2711",
+        "name": "Western Michigan Broncos",
+        "abbreviation": "WMU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-21T19:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 2.5,
+        "home_spread": -2.5,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874409",
+      "home": {
+        "id": "193",
+        "name": "Miami (OH) RedHawks",
+        "abbreviation": "M-OH",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+        "score": 0
+      },
+      "away": {
+        "id": "48",
+        "name": "Delaware Blue Hens",
+        "abbreviation": "DEL",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-22T18:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 1.0,
+        "home_spread": -1.0,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874410",
+      "home": {
+        "id": "290",
+        "name": "Georgia Southern Eagles",
+        "abbreviation": "GASO",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2649",
+        "name": "Toledo Rockets",
+        "abbreviation": "TOL",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-22T22:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 5.6,
+        "home_spread": -5.6,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 13,
+        "games_away": 13,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874411",
+      "home": {
+        "id": "264",
+        "name": "Washington Huskies",
+        "abbreviation": "WASH",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+        "score": 0
+      },
+      "away": {
+        "id": "9",
+        "name": "Arizona State Sun Devils",
+        "abbreviation": "ASU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-23T01:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 5.0,
+        "home_spread": -5.0,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874412",
+      "home": {
+        "id": "55",
+        "name": "Jacksonville State Gamecocks",
+        "abbreviation": "JXST",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+        "score": 0
+      },
+      "away": {
+        "id": "309",
+        "name": "Louisiana Ragin' Cajuns",
+        "abbreviation": "UL",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-23T19:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 0.3,
+        "home_spread": -0.3,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 13,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874413",
+      "home": {
+        "id": "2005",
+        "name": "Air Force Falcons",
+        "abbreviation": "AFA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2636",
+        "name": "UTSA Roadrunners",
+        "abbreviation": "UTSA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-23T22:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 0.4,
+        "home_spread": -0.4,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 13,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401915245",
+      "home": {
+        "id": "204",
+        "name": "Oregon State Beavers",
+        "abbreviation": "ORST",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+        "score": 0
+      },
+      "away": {
+        "id": "24",
+        "name": "Stanford Cardinal",
+        "abbreviation": "STAN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-24T00:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 9.1,
+        "home_spread": -9.1,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874414",
+      "home": {
+        "id": "167",
+        "name": "New Mexico Lobos",
+        "abbreviation": "UNM",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2335",
+        "name": "Liberty Flames",
+        "abbreviation": "LIB",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-24T02:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": -1.6,
+        "home_spread": 1.6,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 13,
+        "games_away": 13,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874415",
+      "home": {
+        "id": "2655",
+        "name": "Tulane Green Wave",
+        "abbreviation": "TULN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+        "score": 0
+      },
+      "away": {
+        "id": "2751",
+        "name": "Wyoming Cowboys",
+        "abbreviation": "WYO",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-24T19:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": -2.0,
+        "home_spread": 2.0,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874416",
+      "home": {
+        "id": "2439",
+        "name": "UNLV Rebels",
+        "abbreviation": "UNLV",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+        "score": 0
+      },
+      "away": {
+        "id": "21",
+        "name": "San Diego State Aztecs",
+        "abbreviation": "SDSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-25T00:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 2.8,
+        "home_spread": -2.8,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 13,
         "trained_through_week": 14,
         "calibrated": false
       }
