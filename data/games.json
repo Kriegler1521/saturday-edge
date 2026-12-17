@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:47:25.088613+00:00",
+  "updated_at": "2026-12-17T09:54:37.590698+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
@@ -58,28 +58,20 @@
         "name": "Fresno State Bulldogs",
         "abbreviation": "FRES",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
-        "score": 14
+        "score": 38
       },
       "away": {
         "id": "6",
         "name": "South Alabama Jaguars",
         "abbreviation": "USA",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-        "score": 0
+        "score": 7
       },
       "kickoff": "2026-12-17T00:30Z",
-      "status": "In Progress",
-      "completed": false,
+      "status": "Final",
+      "completed": true,
       "neutral": true,
-      "prediction": {
-        "home_margin": 2.0,
-        "home_spread": -2.0,
-        "model": "Experimental opponent-adjusted ridge ratings",
-        "games_home": 12,
-        "games_away": 12,
-        "trained_through_week": 14,
-        "calibrated": false
-      }
+      "prediction": null
     },
     {
       "id": "401874405",
