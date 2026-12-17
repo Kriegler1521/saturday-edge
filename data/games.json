@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:55:47.578809+00:00",
+  "updated_at": "2026-12-17T22:07:38.256858+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
@@ -786,6 +786,36 @@
       "prediction": {
         "home_margin": 2.9,
         "home_spread": -2.9,
+        "model": "Experimental opponent-adjusted ridge ratings",
+        "games_home": 12,
+        "games_away": 12,
+        "trained_through_week": 14,
+        "calibrated": false
+      }
+    },
+    {
+      "id": "401874424",
+      "home": {
+        "id": "2579",
+        "name": "South Carolina Gamecocks",
+        "abbreviation": "SC",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+        "score": 0
+      },
+      "away": {
+        "id": "151",
+        "name": "East Carolina Pirates",
+        "abbreviation": "ECU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+        "score": 0
+      },
+      "kickoff": "2026-12-29T19:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "neutral": true,
+      "prediction": {
+        "home_margin": 5.8,
+        "home_spread": -5.8,
         "model": "Experimental opponent-adjusted ridge ratings",
         "games_home": 12,
         "games_away": 12,
