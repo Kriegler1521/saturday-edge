@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:25:09.510974+00:00",
+  "updated_at": "2026-12-23T10:06:18.498664+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
@@ -90,18 +90,10 @@
         "score": 13
       },
       "kickoff": "2026-12-22T22:00Z",
-      "status": "In Progress",
-      "completed": false,
+      "status": "Final",
+      "completed": true,
       "neutral": true,
-      "prediction": {
-        "home_margin": 5.6,
-        "home_spread": -5.6,
-        "model": "Experimental opponent-adjusted ridge ratings",
-        "games_home": 13,
-        "games_away": 13,
-        "trained_through_week": 14,
-        "calibrated": false
-      }
+      "prediction": null
     },
     {
       "id": "401874411",
@@ -110,28 +102,20 @@
         "name": "Washington Huskies",
         "abbreviation": "WASH",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-        "score": 0
+        "score": 41
       },
       "away": {
         "id": "9",
         "name": "Arizona State Sun Devils",
         "abbreviation": "ASU",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-        "score": 0
+        "score": 23
       },
-      "kickoff": "2026-12-23T01:30Z",
-      "status": "Scheduled",
-      "completed": false,
+      "kickoff": "2026-12-23T01:40Z",
+      "status": "Final",
+      "completed": true,
       "neutral": true,
-      "prediction": {
-        "home_margin": 5.0,
-        "home_spread": -5.0,
-        "model": "Experimental opponent-adjusted ridge ratings",
-        "games_home": 12,
-        "games_away": 12,
-        "trained_through_week": 14,
-        "calibrated": false
-      }
+      "prediction": null
     },
     {
       "id": "401874412",
