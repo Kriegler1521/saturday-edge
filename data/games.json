@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:21:03.171349+00:00",
+  "updated_at": "2026-12-25T10:37:55.699134+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
@@ -190,7 +190,7 @@
         "name": "UNLV Rebels",
         "abbreviation": "UNLV",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
-        "score": 14
+        "score": 47
       },
       "away": {
         "id": "21",
@@ -200,18 +200,10 @@
         "score": 25
       },
       "kickoff": "2026-12-25T00:00Z",
-      "status": "In Progress",
-      "completed": false,
+      "status": "Final",
+      "completed": true,
       "neutral": true,
-      "prediction": {
-        "home_margin": 2.8,
-        "home_spread": -2.8,
-        "model": "Experimental opponent-adjusted ridge ratings",
-        "games_home": 12,
-        "games_away": 13,
-        "trained_through_week": 14,
-        "calibrated": false
-      }
+      "prediction": null
     },
     {
       "id": "401874417",
