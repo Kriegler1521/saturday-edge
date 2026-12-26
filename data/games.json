@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:04:03.921662+00:00",
+  "updated_at": "2026-12-26T17:41:30.868914+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
@@ -156,7 +156,7 @@
         "score": 0
       },
       "kickoff": "2026-12-26T17:00Z",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral": true,
       "prediction": {
