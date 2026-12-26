@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:12:39.327615+00:00",
+  "updated_at": "2026-12-26T10:04:03.921662+00:00",
   "source": "ESPN public scoreboard (unofficial)",
   "status": "updated",
   "model_status": "experimental",
@@ -7,28 +7,6 @@
   "training_cutoff": "Before current week",
   "active_week": 15,
   "games": [
-    {
-      "id": "401874411",
-      "home": {
-        "id": "264",
-        "name": "Washington Huskies",
-        "abbreviation": "WASH",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-        "score": 41
-      },
-      "away": {
-        "id": "9",
-        "name": "Arizona State Sun Devils",
-        "abbreviation": "ASU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-        "score": 23
-      },
-      "kickoff": "2026-12-23T01:40Z",
-      "status": "Final",
-      "completed": true,
-      "neutral": true,
-      "prediction": null
-    },
     {
       "id": "401874412",
       "home": {
